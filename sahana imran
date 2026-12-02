@@ -1,0 +1,2195 @@
+   
+ 
+   
+ 
+             
+COMPUTER SCIENCE PROJECT 
+                                EDUSYNC 
+ 
+ 
+                                                 Submitted by 
+Name  :  Dimittra.G 
+                                    Class      : XII B 
+ 
+   
+ 
+   
+ 
+                                                         
+Reg. No :  
+ 
+CERTIFICATE 
+COMPUTER SCIENCE 
+ Certified to be the bonafide project work done by Dimittra. G of Class XII 
+Section B of Pushpalata Vidya Mandir, Tirunelveli-627 011 during the academic 
+year 2025 - 2026. 
+ 
+Signature of Principal           Signature of Teacher 
+  
+School Seal 
+ 
+Submitted for the Senior School Certificate Practical Examination in 
+COMPUTER SCIENCE at Pushpalata Vidya Mandir Senior Secondary School, 
+Tirunelveli.  
+Date :  
+   
+ 
+   
+ 
+ 
+Internal Examiner       External Examiner 
+ACKNOWLEDGEMENT 
+ 
+I wish to express my deep gratitude and sincere thanks to Senior Principal                            
+Mrs. PUSHPAVENI AYYAPPAN for her encouragement and the facilities 
+provided for this project work.  
+ 
+I extend my heartfelt thanks to my Computer Science teacher                              
+Mr. Ranjithkumar S who guided me to successfully complete this project. 
+ 
+I take this opportunity to express my deep sense of gratitude for their 
+invaluable guidance, constant encouragement, constructive comments, sympathetic 
+attitude and immense motivation, which have sustained my efforts at all stages of 
+this project work. 
+ 
+ 
+  
+ 
+  
+   
+ 
+   
+ 
+ 
+ 
+INDEX 
+ 
+S.NO TITLE PAGE.NO 
+1 Description 01 
+2 Source Code 12 
+3 Output 80 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+   
+ 
+DESCRIPTION 
+PROBLEM DEFINITION: 
+In many educational institutions, core administrative and academic processes — 
+such as student enrollment, attendance tracking, fee structure, scheduling, 
+examination management are still performed manually or through disconnected 
+systems. This traditional approach results in several operational challenges, 
+including data redundancy, delays in information processing, human errors, and 
+limited visibility into institutional performance. 
+The absence of an integrated digital platform leads to inefficiencies in managing 
+student and staff records, poor coordination among departments, and limited access 
+to real-time data for informed decision-making. Additionally, reliance on paper
+based documentation increases the risk of data loss and hampers sustainability 
+efforts. 
+To address these issues, Edusync - a centralized, secure, and user-friendly digital 
+solution that automates and streamlines school operations. The proposed system 
+integrates various functions such as admissions, attendance, examinations, fee 
+management to enhance efficiency, transparency, and overall institutional 
+effectiveness. 
+ 
+OBJECTIVES: 
+General Objective 
+To develop an integrated School Management System that automates and 
+streamlines administrative, improves data accuracy, and enhances communication 
+among students, teachers, parents, and administrators. 
+ Specific Objectives 
+1. To design a centralized database for managing student, staff, and 
+academic records securely and efficiently. 
+2. To automate attendance management and enable real-time tracking and 
+reporting of student attendance. 
+   
+ 
+   
+ 
+3. To display fee structures for all grades. 
+4. To display exam schedules and holidays. 
+ 
+METHODOLOGY: 
+The Edusync software contains 3 main modules: 
+1. User Authentication 
+2. Admin Access 
+3. Student Access 
+USER AUTHENTICATION: 
+User authentication in EduSync ensures that only authorized individuals can 
+access specific system functionalities. The authentication mechanism provides 
+role-based access control, dividing users into two main categories — Admin and 
+Student — each with different privileges and permissions. 
+ 
+Role Identification: 
+ If valid credentials are found, the system retrieves the user’s role (admin or 
+student). 
+ Based on the role, the system redirects to the appropriate dashboard: 
+o Admin Panel – full access to student, staff, and attendance 
+management. 
+o Student Panel – limited access to personal details, attendance, and 
+fee information. 
+Invalid Login Handling: 
+ If the entered credentials don’t match any record, the system displays an 
+“Invalid Login” message and denies access. 
+  
+ 
+   
+ 
+   
+ 
+ 
+USER ROLES AND PRIVILEGES 
+Role Access Level Functionalities 
+Admin Full Access Add, view, update, and delete students/staff; view 
+attendance; manage users;   reset passwords. 
+Student Limited 
+Access 
+View personal bio-data, attendance reports, fee 
+structure, exam schedule, and uniform details. 
+ADMIN: 
+Default Admin Credentials: 
+ Username: admin 
+ Password: admin123 
+Admins can later add new users or reset passwords for security management. 
+ 
+ Admin Dashboard Overview 
+Once logged in, the administrator gains access to a menu-driven dashboard that 
+provides full control over the school’s data management system. 
+The dashboard is interactive, allowing the admin to perform operations by entering 
+numeric choices. 
+ 
+ Admin Features 
+Below is a complete list of features and functionalities available to the 
+administrator: 
+ Student Management 
+ Add Student: Register new students with details like Roll No., Name, 
+Gender, Stream, DOB, Address, and Blood Group. 
+   
+ 
+   
+ 
+ View All Students: Display all student records in an organized tabular 
+format. 
+ Search Student: Retrieve full details of a student by entering their Roll 
+Number. 
+ Update Student: Modify existing student details while preserving data 
+integrity. 
+ Delete Student: Remove student data (attendance records linked to the 
+student are deleted automatically). 
+ 
+B. Staff Management 
+ Add Staff: Add new staff members with information such as ID, Name, 
+Gender, Department, Email, and Contact Details. 
+ View All Staff: Display a list of all staff members with department 
+grouping. 
+ Search Staff: Retrieve complete staff details by entering their ID number. 
+ Update Staff: Edit existing staff information. 
+ Delete Staff: Remove staff records from the system. 
+ 
+C. Attendance Management 
+ View All Attendance: View attendance records of all students, including 
+Roll No., Date, Place, Entry Time, and Exit Time. 
+ Clear Attendance: Delete attendance data for a specific student if 
+necessary. 
+ 
+STUDENT: 
+Default Student Credentials: 
+ Username: student 
+ Password: student123 
+These can be changed or reset by the administrator through the admin panel. 
+   
+ 
+   
+ 
+ 
+�
+� 2. Student Dashboard Overview 
+After successful login, students are directed to a simple and user-friendly menu
+based dashboard. 
+The dashboard allows them to access personal academic information, attendance, 
+fees, and schedules without altering the main database. 
+Each option is number-based, ensuring easy navigation through keyboard inputs. 
+ 
+ Student Features 
+Below are all the major features available to students through their dashboard: 
+ Attendance Management 
+  Mark Attendance (Entry/Exit): 
+Students can record their presence when entering or leaving school premises. 
+The system automatically stores: 
+o Date 
+o Time (entry or exit) 
+o Location (e.g., Class, Lab, Library) 
+ View Attendance Report: 
+Displays a complete attendance history including date, entry time, and exit 
+time. 
+ 
+ Personal Information 
+ View My Biodata: 
+Displays student details such as: 
+o Roll Number 
+o Name 
+o Gender 
+o Stream 
+o Date of Birth 
+o Contact Information 
+   
+ 
+   
+ 
+o Address 
+o Blood Group 
+ 
+ Fee Management 
+ View Fee Structure: 
+Displays detailed annual fee breakdown based on the student’s grade and 
+stream (Science or Commerce). 
+Includes: 
+o Term fees 
+o Book and uniform charges 
+o Transportation and lab/activity fees 
+o Hostel and food fee options (for higher grades) 
+ 
+ Uniform Schedule 
+ Check Uniform Schedule: 
+Displays the day-wise uniform plan for the student’s grade. 
+Specifies which days require: 
+o Navy Blue Uniform 
+o Sports Uniform 
+o Activity Uniform 
+ 
+ Academic and Exam Information 
+ View Exam Schedule: 
+Shows detailed exam timetables based on grade level, including: 
+o Revision Tests 
+o Term Exams 
+o Annual Exams 
+o Board Exam preparations (for Grade 10 and 12) 
+ View Holidays and Events: 
+Provides a list of upcoming holidays and special events such as Annual Day, 
+Sports Day, and festivals. 
+   
+ 
+   
+ 
+ 
+ Logout 
+ 🚪 Logout Option: 
+Allows students to safely exit their dashboard, ending the session to prevent 
+unauthorized access. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+   
+ 
+   
+ 
+SOURCE CODE 
+ 
+import mysql.connector as sqltor 
+from datetime import datetime, date 
+ 
+def setup(): 
+ 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root') 
+    cursor = mycon.cursor() 
+ 
+    cursor.execute("CREATE DATABASE IF NOT EXISTS school") 
+    cursor.execute("USE school") 
+ 
+    # Student table 
+    cursor.execute(""" 
+        CREATE TABLE IF NOT EXISTS student( 
+            Sno INT AUTO_INCREMENT PRIMARY KEY, 
+            Roll_no INT UNIQUE, 
+            Name VARCHAR(100), 
+            Gender VARCHAR(10), 
+            Stream VARCHAR(50), 
+            DOB DATE, 
+   
+ 
+   
+ 
+            House VARCHAR(50), 
+            Phone VARCHAR(15), 
+            Address VARCHAR(200), 
+            Blood_Group VARCHAR(5) 
+        ) 
+    """) 
+ 
+    # Staff table 
+    cursor.execute(""" 
+        CREATE TABLE IF NOT EXISTS staff( 
+            StaffID INT AUTO_INCREMENT PRIMARY KEY, 
+            ID_Number INT UNIQUE, 
+            Name VARCHAR(100), 
+            Gender VARCHAR(10), 
+            Department VARCHAR(50), 
+            DOB DATE, 
+            Email VARCHAR(100), 
+            Phone VARCHAR(15), 
+            Address VARCHAR(200) 
+        ) 
+    """) 
+ 
+    # Attendance:  
+   
+ 
+   
+ 
+    cursor.execute(""" 
+        CREATE TABLE IF NOT EXISTS attendance( 
+            AID INT AUTO_INCREMENT PRIMARY KEY, 
+            Roll_no INT, 
+            Date DATE, 
+            Place VARCHAR(50), 
+            Entry_Time TIME, 
+            Exit_Time TIME, 
+            FOREIGN KEY (Roll_no) REFERENCES student(Roll_no) ON DELETE 
+CASCADE 
+        ) 
+    """) 
+ 
+    # Users table 
+    cursor.execute(""" 
+        CREATE TABLE IF NOT EXISTS users( 
+            UID INT AUTO_INCREMENT PRIMARY KEY, 
+            Username VARCHAR(50) UNIQUE, 
+            Password VARCHAR(50), 
+            Role ENUM('admin','student') 
+        ) 
+    """) 
+ 
+   
+ 
+   
+ 
+    cursor.execute("INSERT IGNORE INTO users (Username, Password, Role) 
+VALUES ('admin','admin123','admin')") 
+    cursor.execute("INSERT IGNORE INTO users (Username, Password, Role) 
+VALUES ('student','student123','student')") 
+ 
+    mycon.commit() 
+    mycon.close() 
+ 
+if __name__ == "__main__": 
+    setup() 
+    print("\t\t\t\t      ~~~~~~~~~~~~~~~~~") 
+    print("\t\t\t\t      WELCOME TO EDUSYNC") 
+    print("\t\t\t\t      ~~~~~~~~~~~~~~~~~") 
+     
+#ADD 
+def add_student(): 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print("\t\t\t\t\t--- ADD STUDENT ---") 
+   
+ 
+   
+ 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    try: 
+        roll = int(input("\nEnter Roll No (unique): ")) 
+    except ValueError: 
+        print("❌ Invalid roll no.") 
+        mycon.close() 
+        return 
+ 
+    name = input("\nEnter Full Name: ") 
+    gender = input("\nEnter Gender (M/F): ") 
+    stream = input("\nEnter Stream (Science/Commerce/Arts): ") 
+    dob = input("\nEnter Date of Birth (YYYY-MM-DD): ") 
+    house = input("\nEnter House (Red/Blue/Green/Yellow): ") 
+    phone = input("\nEnter Phone Number: ") 
+    address = input("\nEnter Address: ") 
+    blood = input("\nEnter Blood Group: ") 
+ 
+    try: 
+        cursor.execute(""" 
+            INSERT INTO student  
+            (Roll_no, Name, Gender, Stream, DOB, House, Phone, Address, 
+Blood_Group) 
+   
+ 
+   
+ 
+            VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s) 
+        """, (roll, name, gender, stream, dob, house, phone, address, blood)) 
+        mycon.commit() 
+        print("\n✅ Student added successfully!") 
+    except sqltor.Error as err: 
+        print("\n❌ Error inserting student:", err) 
+    mycon.close() 
+ 
+def add_staff(): 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+ 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print("\t\t\t\t\t--- ADD STAFF ---") 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    try: 
+        idnum = int(input("\nEnter Staff ID Number (unique): ")) 
+    except ValueError: 
+        print("❌ Invalid ID number.") 
+   
+ 
+   
+ 
+        mycon.close() 
+        return 
+ 
+    name = input("\nEnter Name: ") 
+    gender = input("\nEnter Gender: ") 
+    dept = input("\nEnter Department: ") 
+    dob = input("\nEnter DOB (YYYY-MM-DD): ") 
+    email = input("\nEnter Email: ") 
+    phone = input("\nEnter Phone: ") 
+    address = input("\nEnter Address: ") 
+ 
+    try: 
+        cursor.execute(""" 
+            INSERT INTO staff (ID_Number, Name, Gender, Department, DOB, 
+Email, Phone, Address) 
+            VALUES (%s,%s,%s,%s,%s,%s,%s,%s) 
+        """, (idnum, name, gender, dept, dob, email, phone, address)) 
+        mycon.commit() 
+        print("\n✅ Staff added successfully!") 
+    except sqltor.Error as err: 
+        print("\n❌ Error inserting staff:", err) 
+    mycon.close() 
+ 
+   
+ 
+   
+ 
+#ATTENDANCE 
+def mark_attendance(): 
+    roll = input("\nEnter your Roll Number: ") 
+    place = input("\nEnter Place (Class/Lab/Library): ").strip().title() 
+    today = date.today() 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+    cursor.execute("SELECT Name FROM student WHERE Roll_no=%s", (roll,)) 
+    s = cursor.fetchone() 
+    if not s: 
+        print("❌ Invalid Roll Number.") 
+        mycon.close() 
+        return 
+ 
+    cursor.execute(""" 
+        SELECT AID, Entry_Time, Exit_Time  
+        FROM attendance  
+        WHERE Roll_no=%s AND Date=%s AND Place=%s 
+    """, (roll, today, place)) 
+    rec = cursor.fetchone() 
+ 
+    now_time = datetime.now().time() 
+   
+ 
+   
+ 
+ 
+    if not rec: 
+        cursor.execute(""" 
+            INSERT INTO attendance (Roll_no, Date, Place, Entry_Time) 
+            VALUES (%s,%s,%s,%s) 
+        """, (roll, today, place, now_time)) 
+        mycon.commit() 
+        print(f"\n✅ Entry marked at {str(now_time)[:8]} for {place}.") 
+    elif rec[1] and not rec[2]: 
+        cursor.execute("UPDATE attendance SET Exit_Time=%s WHERE 
+AID=%s", (now_time, rec[0])) 
+        mycon.commit() 
+        print(f"\n✅ Exit marked at {str(now_time)[:8]} for {place}.") 
+    else: 
+        print("\n⚠️ Already marked entry & exit today at this place.") 
+    mycon.close() 
+ 
+#VIEW 
+ 
+def view_all_students(): 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+   
+ 
+   
+ 
+    cursor.execute("SELECT Roll_no, Name, Stream FROM student ORDER BY 
+Roll_no") 
+    rows = cursor.fetchall() 
+    mycon.close() 
+ 
+    if not rows: 
+        print("⚠️ No student found.") 
+        return 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print("\t\t\t\t\t--- STUDENTS ---") 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print("ID     | Name                           | Stream") 
+    print("-"*65) 
+    for r in rows: 
+        print(f"{str(r[0]).ljust(6)}  | {r[1].ljust(30)} | {r[2]}") 
+  
+    if not rows: 
+        print("⚠️ No students found.") 
+        return 
+ 
+   
+ 
+   
+ 
+def view_all_staff(): 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+    cursor.execute("SELECT ID_Number, Name, Department FROM staff ORDER 
+BY ID_Number") 
+    rows = cursor.fetchall() 
+    mycon.close() 
+ 
+    if not rows: 
+        print("⚠️ No staff found.") 
+        return 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print("\t\t\t\t\t--- STAFF ---") 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print("ID      | Name                           | Department") 
+    print("-"*65) 
+    for r in rows: 
+        print(f"{str(r[0]).ljust(6)} | {r[1].ljust(30)} | {r[2]}") 
+ 
+def view_attendance_report(): 
+   
+ 
+   
+ 
+    roll = input("\nEnter Roll Number: ") 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+    cursor.execute(""" 
+        SELECT Date, Place, Entry_Time, Exit_Time 
+        FROM attendance WHERE Roll_no=%s 
+        ORDER BY Date DESC, AID DESC 
+    """, (roll,)) 
+    rows = cursor.fetchall() 
+    mycon.close() 
+ 
+    if not rows: 
+        print("⚠️ No attendance found.") 
+        return 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print("\t\t\t\t\t--- ATTENDANCE REPORT ---") 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print("Date             | Place     | Entry      | Exit") 
+    print("-"*50) 
+   
+ 
+   
+ 
+    for r in rows: 
+        d = str(r[0]) 
+        p = r[1] 
+        en = str(r[2])[:8] if r[2] else "-" 
+        ex = str(r[3])[:8] if r[3] else "-" 
+        print(f"{d} | {p.ljust(9)} | {en.ljust(7)} | {ex}") 
+ 
+def view_all_attendance(): 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+    cursor.execute(""" 
+        SELECT Roll_no, Date, Place, Entry_Time, Exit_Time 
+        FROM attendance 
+        ORDER BY Date DESC, AID DESC 
+    """) 
+    rows = cursor.fetchall() 
+    mycon.close() 
+ 
+    if not rows: 
+        print("⚠️ No attendance data.") 
+        return 
+   
+ 
+   
+ 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print("\t\t\t\t\t--- ALL ATTENDANCE ---") 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print("Roll | Date            | Place     | Entry      | Exit") 
+    print("-"*75) 
+    for r in rows: 
+        print(f"{str(r[0]).ljust(4)} | {str(r[1])} | {r[2].ljust(9)} | {str(r[3])[:8].ljust(7) if 
+r[3] else '-'.ljust(7)} | {str(r[4])[:8] if r[4] else '-'}") 
+ 
+#  SEARCH  
+ 
+def search_student(): 
+    roll = input("\nEnter Roll Number to search: ") 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+    cursor.execute("SELECT * FROM student WHERE Roll_no=%s", (roll,)) 
+    rec = cursor.fetchone() 
+    mycon.close() 
+ 
+    if not rec: 
+   
+ 
+   
+ 
+        print("⚠️ Student not found.") 
+        return 
+ 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print("\t\t\t\t\t--- STUDENT DETAILS ---") 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print(f"\nRoll No\t\t: {rec[1]}") 
+    print(f"\nName\t\t: {rec[2]}") 
+    print(f"\nGender\t\t: {rec[3]}") 
+    print(f"\nStream\t\t: {rec[4]}") 
+    print(f"\nDOB\t\t: {rec[5]}") 
+    print(f"\nHouse\t\t: {rec[6]}") 
+    print(f"\nPhone\t\t: {rec[7]}") 
+    print(f"\nAddress\t\t: {rec[8]}") 
+    print(f"\nBlood Group\t: {rec[9]}") 
+ 
+def search_staff(): 
+    idnum = input("\nEnter Staff ID to search: ") 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+   
+ 
+   
+ 
+    cursor = mycon.cursor() 
+    cursor.execute("SELECT * FROM staff WHERE ID_Number=%s", (idnum,)) 
+    rec = cursor.fetchone() 
+    mycon.close() 
+ 
+    if not rec: 
+        print("⚠️ Staff not found.") 
+        return 
+    print("\n--- STAFF DETAILS ---") 
+    print(f"\nID\t: {rec[1]}") 
+    print(f"\nName\t: {rec[2]}") 
+    print(f"\nGender\t: {rec[3]}") 
+    print(f"\nDept\t: {rec[4]}") 
+    print(f"\nDOB\t: {rec[5]}") 
+    print(f"\nEmail\t: {rec[6]}") 
+    print(f"\nPhone\t: {rec[7]}") 
+    print(f"\nAddress\t: {rec[8]}") 
+ 
+# UPDATE  
+ 
+def update_student(): 
+    roll = input("\nEnter Roll Number to update: ") 
+   
+ 
+   
+ 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+    cursor.execute("SELECT * FROM student WHERE Roll_no=%s", (roll,)) 
+    rec = cursor.fetchone() 
+ 
+    if not rec: 
+        print("⚠️ Student not found.") 
+        mycon.close() 
+        return 
+ 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print("\t\t\t\t\t--- UPDATE STUDENT (Enter to keep) ---") 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    name = input(f"\nName [{rec[2]}]: ") or rec[2] 
+    gender = input(f"\nGender [{rec[3]}]: ") or rec[3] 
+    stream = input(f"\nStream [{rec[4]}]: ") or rec[4] 
+    dob = input(f"\nDOB [{rec[5]}]: ") or str(rec[5]) 
+    house = input(f"\nHouse [{rec[6]}]: ") or rec[6] 
+    phone = input(f"\nPhone [{rec[7]}]: ") or rec[7] 
+   
+ 
+   
+ 
+    address = input(f"\nAddress [{rec[8]}]: ") or rec[8] 
+    blood = input(f"\nBlood Group [{rec[9]}]: ") or rec[9] 
+ 
+    cursor.execute(""" 
+        UPDATE student  
+        SET Name=%s, Gender=%s, Stream=%s, DOB=%s, House=%s, Phone=%s, 
+Address=%s, Blood_Group=%s 
+        WHERE Roll_no=%s 
+    """, (name, gender, stream, dob, house, phone, address, blood, roll)) 
+    mycon.commit() 
+    print("\n✅ Student updated successfully!") 
+    mycon.close() 
+ 
+def update_staff(): 
+    idnum = input("\nEnter Staff ID to update: ") 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+    cursor.execute("SELECT * FROM staff WHERE ID_Number=%s", (idnum,)) 
+    rec = cursor.fetchone() 
+ 
+    if not rec: 
+        print("⚠️ Staff not found.") 
+   
+ 
+   
+ 
+        mycon.close() 
+        return 
+ 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    print("\t\t\t\t\t--- UPDATE STAFF (Enter to keep) ---") 
+    
+print("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~") 
+    name = input(f"\nName [{rec[2]}]: ") or rec[2] 
+    gender = input(f"\nGender [{rec[3]}]: ") or rec[3] 
+    dept = input(f"\nDepartment [{rec[4]}]: ") or rec[4] 
+    dob = input(f"\nDOB [{rec[5]}]: ") or str(rec[5]) 
+    email = input(f"\nEmail [{rec[6]}]: ") or rec[6] 
+    phone = input(f"\nPhone [{rec[7]}]: ") or rec[7] 
+    address = input(f"\nAddress [{rec[8]}]: ") or rec[8] 
+ 
+    cursor.execute(""" 
+        UPDATE staff 
+        SET Name=%s, Gender=%s, Department=%s, DOB=%s, Email=%s, 
+Phone=%s, Address=%s 
+        WHERE ID_Number=%s 
+    """, (name, gender, dept, dob, email, phone, address, idnum)) 
+   
+ 
+   
+ 
+    mycon.commit() 
+    print("\n✅ Staff updated successfully!") 
+    mycon.close() 
+ 
+ 
+# DELETE  
+ 
+def delete_student(): 
+    roll = input("\nEnter Roll Number to delete: ") 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+    cursor.execute("\nSELECT * FROM student WHERE Roll_no=%s", (roll,)) 
+    rec = cursor.fetchone() 
+ 
+    if not rec: 
+        print("⚠️ No student found.") 
+        mycon.close() 
+        return 
+ 
+    confirm = input(f"\nDelete {rec[2]} (Roll {rec[1]})? (y/n): ") 
+    if confirm.lower() == 'y': 
+        cursor.execute("DELETE FROM student WHERE Roll_no=%s", (roll,)) 
+   
+ 
+   
+ 
+        cursor.execute("DELETE FROM attendance WHERE Roll_no=%s", (roll,)) 
+ 
+        mycon.commit() 
+        print("✅ Student deleted (and attendance cleaned).") 
+    else: 
+        print("❌ Deletion cancelled.") 
+    mycon.close() 
+ 
+def delete_staff(): 
+    idnum = input("\nEnter Staff ID to delete: ") 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+    cursor.execute("SELECT * FROM staff WHERE ID_Number=%s", (idnum,)) 
+    rec = cursor.fetchone() 
+ 
+    if not rec: 
+        print("\n⚠️ No staff found.") 
+        mycon.close() 
+        return 
+ 
+    confirm = input(f"\nDelete {rec[2]} (ID {rec[1]})? (y/n): ") 
+    if confirm.lower() == 'y': 
+   
+ 
+   
+ 
+        cursor.execute("DELETE FROM staff WHERE ID_Number=%s", (idnum,)) 
+        mycon.commit() 
+        print("\n ✅ Staff Deleted.") 
+    else: 
+        print("\n ❌ Deletion cancelled.") 
+    mycon.close() 
+ 
+#---Kindergarden--- 
+def LKG(): 
+    print("\nFee Structure for LKG") 
+    print("__________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹22,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹20,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹6,000") 
+    print("\nTransportation Fee\t\t\t: ₹18,000 ") 
+    print("\nLab and Activity Fee \t\t\t: -") 
+    print("\nUniform Fee \t\t\t: ₹4,000") 
+    print("\nTotal\t\t\t\t: ₹70,000") 
+     
+def UKG(): 
+    print("Fee Structure for UKG") 
+    print("__________________") 
+   
+ 
+   
+ 
+    print("\nTerm 1 Fee\t\t\t: ₹22,000") 
+    print("\nTerm 2 Fee\t\t\t: ₹20,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹6,800") 
+    print("\nTransportation Fee\t\t\t: ₹19,000 ") 
+    print("\nLab and Activity Fee \t\t\t: -") 
+    print("\nUniform Fee \t\t\t: ₹4,000") 
+    print("\nTotal \t\t\t\t: ₹71,800") 
+ 
+#---Primary Classes--- 
+def ONE(): 
+    print("Fee Structure for GRADE 1") 
+    print("______________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹24,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹21,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹7,000") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+    print("\nLab and Activity Fee \t\t\t: -") 
+    print("\nUniform Fee \t\t\t: ₹4,500") 
+    print("\nTotal \t\t\t\t: ₹76,500") 
+ 
+def TWO(): 
+    print("Fee Structure for GRADE 2") 
+    print("______________________") 
+   
+ 
+   
+ 
+    print("\nTerm 1 Fee\t\t\t: ₹25,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹21,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹7,000") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+    print("\nLab and Activity Fee \t\t\t: -") 
+    print("\nUniform Fee \t\t\t: ₹4,500") 
+    print("\nTotal \t\t\t\t: ₹77,500") 
+     
+def THREE(): 
+    print("Fee Structure for GRADE 3") 
+    print("______________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹25,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹22,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹7,500") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+    print("\nLab and Activity Fee \t\t\t: -") 
+    print("\nUniform Fee \t\t\t: ₹5000") 
+    print("\nTotal \t\t\t\t: ₹79,500") 
+     
+def FOUR(): 
+    print("Fee Structure for GRADE 4") 
+    print("______________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹26,000 ") 
+   
+ 
+   
+ 
+    print("\nTerm 2 Fee\t\t\t: ₹22,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹7500") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+    print("\nLab and Activity Fee \t\t\t: -") 
+    print("\nUniform Fee \t\t\t: ₹5000") 
+    print("\nTotal \t\t\t\t: ₹80,500") 
+def FIVE(): 
+    print("Fee Structure for GRADE 5") 
+    print("______________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹28,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹22,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹7500") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+    print("\nLab and Activity Fee \t\t\t: -") 
+    print("\nUniform Fee \t\t\t: ₹5000") 
+    print("\nTotal \t\t\t\t: ₹82,500") 
+ 
+#---Middle School---     
+def SIX(): 
+    print("Fee Structure for GRADE 6") 
+    print("______________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹30,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹24,000  ") 
+   
+ 
+   
+ 
+    print("\nBook Fee\t\t\t\t: ₹8000") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+    print("\nLab and Activity Fee \t\t\t: ₹4000") 
+    print("\nUniform Fee \t\t\t: ₹5000") 
+    print("\nTotal \t\t\t\t: ₹91,500") 
+def SEVEN(): 
+    print("Fee Structure for GRADE 7") 
+    print("______________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹32,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹24,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹8000") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+    print("\nLab and Activity Fee \t\t\t: ₹4000") 
+    print("\nUniform Fee \t\t\t: ₹5000") 
+    print("\nTotal \t\t\t\t: ₹93,500") 
+     
+def EIGHT(): 
+    print("Fee Structure for GRADE 8") 
+    print("______________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹34,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹24,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹8000") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+   
+ 
+   
+ 
+    print("\nLab and Activity Fee \t\t\t: ₹4000") 
+    print("\nUniform Fee \t\t\t: ₹5000") 
+    print("\nTotal \t\t\t\t: ₹95,500") 
+ 
+#---Secondary Classes--- 
+def NINE(): 
+    print("Fee Structure for GRADE 9") 
+    print("______________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹36,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹28,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹8500") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+    print("\nLab and Activity Fee \t\t\t: ₹5000") 
+    print("\nUniform Fee \t\t\t: ₹5000") 
+    print("\nTotal \t\t\t : ₹1,02,500") 
+           
+def TEN(): 
+    print("Fee Structure for GRADE 10 ") 
+    print("_______________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹38,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹28,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹8500") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+   
+ 
+   
+ 
+    print("\nLab and Activity Fee \t\t\t: ₹5000") 
+    print("\nUniform Fee \t\t\t: ₹5000") 
+    print("\nTotal \t\t\t\t: ₹1,04,500 ") 
+ 
+#--- Senior Secondary Classes---     
+def ELEVEN_SCI(): 
+    print("Fee Structure for GRADE 11 (Science)") 
+    print("_______________________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹40,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹28,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹9000") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+    print("\nLab and Activity Fee \t\t\t: ₹6000") 
+    print("\nUniform Fee \t\t\t: ₹5000") 
+    print("\nTotal \t\t\t\t: ₹1,08,500") 
+ 
+def ELEVEN_COM(): 
+    print("Fee Structure for GRADE 11 (Commerce)") 
+    print("__________________________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹38,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹28,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹9000") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+   
+ 
+   
+ 
+    print("\nLab and Activity Fee \t\t\t: ₹4500") 
+    print("\nUniform Fee \t\t\t: ₹5000") 
+    print("\nTotal \t\t\t\t: ₹1,04,500") 
+     
+def TWELVE_SCI(): 
+    print("\nFee Structure for GRADE 12 (Science)") 
+    print("_______________________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹42,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹28,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹9000") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+    print("\nLab and Activity Fee \t\t\t: ₹6000") 
+    print("\nUniform Fee \t\t\t: ₹5000") 
+    print("\nTotal \t\t\t\t: ₹1,10,000") 
+ 
+def TWELVE_COM(): 
+    print("Fee Structure for GRADE 12 (Commerce)") 
+    print("__________________________________") 
+    print("\nTerm 1 Fee\t\t\t: ₹40,000 ") 
+    print("\nTerm 2 Fee\t\t\t: ₹28,000  ") 
+    print("\nBook Fee\t\t\t\t: ₹9000") 
+    print("\nTransportation Fee\t\t\t: ₹20,000 ") 
+    print("\nLab and Activity Fee \t\t\t: ₹4500") 
+   
+ 
+   
+ 
+    print("\nUniform Fee \t\t\t: ₹5000") 
+    print("\nTotal \t\t\t\t: ₹1,06,500") 
+ 
+def fees(): 
+    print("\n1) Annual Fees") 
+    print("\n2) Hostel and Food Fees") 
+    choice = input("\nEnter your choice : ") 
+    if choice == "1": 
+        grade = input("\nEnter student's grade : ") 
+        if grade ==  "LKG": 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t  Annual Fee Structure") 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t        KINDERGARDEN") 
+            print("\t\t\t\t       _________________") 
+            LKG() 
+        elif grade == "UKG": 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t  Annual Fee Structure") 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t        KINDERGARDEN") 
+            print("\t\t\t\t       _________________") 
+            UKG() 
+   
+ 
+   
+ 
+        elif grade == "1": 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t  Annual Fee Structure") 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t        GRADE - 1") 
+            print("\t\t\t\t       ___________") 
+            ONE() 
+        elif grade == "2": 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t  Annual Fee Structure") 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t        GRADE - 2") 
+            print("\t\t\t\t       ___________") 
+            TWO() 
+        elif grade == "3": 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t  Annual Fee Structure") 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t        GRADE - 3") 
+            print("\t\t\t\t       ___________") 
+            THREE() 
+        elif grade == "4": 
+            print("\t\t\t\t-------------------------") 
+   
+ 
+   
+ 
+            print("\n\t\t\t\t  Annual Fee Structure") 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t        GRADE - 4") 
+            print("\t\t\t\t       ___________") 
+            FOUR() 
+        elif grade == "5": 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t  Annual Fee Structure") 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t        GRADE - 5") 
+            print("\t\t\t\t       ___________") 
+            FIVE() 
+        elif grade == "6": 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t  Annual Fee Structure") 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t        GRADE - 6") 
+            print("\t\t\t\t       ___________") 
+            SIX() 
+        elif grade == "7": 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t  Annual Fee Structure") 
+            print("\t\t\t\t-------------------------") 
+   
+ 
+   
+ 
+            print("\n\t\t\t\t        GRADE - 7") 
+            print("\t\t\t\t       ___________") 
+            SEVEN() 
+        elif grade == "8": 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t  Annual Fee Structure") 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t        GRADE - 8") 
+            print("\t\t\t\t       ___________") 
+            EIGHT() 
+        elif grade == "9": 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t  Annual Fee Structure") 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t        GRADE - 9") 
+            print("\t\t\t\t       ___________") 
+            NINE() 
+        elif grade == "10": 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t  Annual Fee Structure") 
+            print("\t\t\t\t-------------------------") 
+            print("\n\t\t\t\t        GRADE - 10") 
+            print("\t\t\t\t       ___________") 
+   
+ 
+   
+ 
+            TEN() 
+        elif grade == "11": 
+            stream = input("\nEnter your Stream (Science/Commerce): ") 
+            if stream == "Science" : 
+                print("\t\t\t\t-------------------------") 
+                print("\n\t\t\t\t  Annual Fee Structure") 
+                print("\t\t\t\t-------------------------") 
+                print("\n\t\t\t                 GRADE - 11(Science)") 
+                print("\t\t\t\t _________________") 
+                ELEVEN_SCI() 
+            elif stream == "Commerce": 
+                print("\t\t\t\t-------------------------") 
+                print("\n\t\t\t\t  Annual Fee Structure") 
+                print("\t\t\t\t-------------------------") 
+                print("\n\t\t\t                 GRADE - 11 (Commerce)") 
+                print("\t\t\t\t _____________________") 
+                ELEVEN_COM() 
+        elif grade == "12": 
+            stream = input("\nEnter your Stream (Science/Commerce): ") 
+            if stream == "Science" : 
+                print("\t\t\t\t-------------------------") 
+                print("\n\t\t\t\t  Annual Fee Structure") 
+                print("\t\t\t\t-------------------------") 
+   
+ 
+   
+ 
+                print("\n\t\t\t                 GRADE - 12(Science)") 
+                print("\t\t\t\t _________________") 
+                TWELVE_SCI() 
+            elif stream == "Commerce": 
+                print("\t\t\t\t-------------------------") 
+                print("\n\t\t\t\t  Annual Fee Structure") 
+                print("\t\t\t\t-------------------------") 
+                print("\n\t\t\t                 GRADE - 12 (Commerce)") 
+                print("\t\t\t\t _____________________") 
+                TWELVE_COM() 
+        else : 
+            print("Invalid Choice") 
+ 
+    elif choice == "2": 
+        print("\t\t\t\t\t-------------------------") 
+        print("\n\t\t\t\t\t Hostel Fee ") 
+        print("\t\t\t\t\t-------------------------") 
+        print("\n1. Instructions") 
+        print("\n2. Fee Structure") 
+        ins = input("\nEnter your choice: ") 
+        if ins == "1": 
+            print("\nINSTRUCTIONS TO BE FOLLOWED IN DORMS") 
+            print("______________________________________") 
+   
+ 
+   
+ 
+            print(" 🏫 **General Hostel Instructions for School Students**") 
+            print("\n1. **Attendance & Timings**") 
+            print("-----------------------------") 
+            print("* Students must report to the hostel on the assigned date and time.") 
+            print("* No student is allowed to leave the hostel premises without prior 
+permission from the warden.") 
+            print("* Daily roll call will be taken in the morning and night. Attendance 
+is compulsory.") 
+            print("\n2. **Discipline & Conduct**") 
+            print("----------------------------") 
+            print("* Respect hostel authorities, staff, and fellow students at all times.") 
+            print("* Strict silence must be observed during study hours and after lights 
+out.") 
+            print("* Bullying, ragging, or any form of harassment is strictly prohibited 
+and will lead to disciplinary action.") 
+            print("* Use of abusive language or violent behavior will not be tolerated.") 
+            print("\n3. **Cleanliness & Hygiene**") 
+            print("-----------------------------") 
+            print("* Keep your room and common areas clean and tidy.") 
+            print("* Personal hygiene must be maintained at all times.") 
+            print("* Students are responsible for keeping their beds, cupboards, and 
+belongings neat.") 
+            print("\n4. **Meals & Dining Hall**") 
+            print("---------------------------") 
+   
+ 
+   
+ 
+            print("* Meals will be served only during scheduled timings in the dining 
+hall.") 
+            print("* Wasting food is discouraged. Take only as much as you can eat.") 
+            print("* Students must be punctual and maintain discipline in the dining 
+area.") 
+            print("\n5. **Study Time**") 
+            print("------------------") 
+            print("* Designated study hours must be strictly observed.") 
+            print("* Students should bring all necessary materials for self-study to the 
+study area.") 
+            print("* Noise or group discussion is not allowed during study hours unless 
+permitted by the warden or tutor.") 
+            print("\n6. **Safety & Security**") 
+            print("------------------------") 
+            print("* Electrical appliances (heaters, kettles, etc.) are not allowed in 
+hostel rooms.") 
+            print("* Students must inform the warden of any health issues or 
+emergencies immediately.") 
+            print("* Fire exits and safety instructions must be followed. Tampering 
+with safety equipment is a serious offense.") 
+            print("\n7. **Visitors & Communication**") 
+            print("---------------------------------") 
+            print("* Visitors are allowed only on designated days and times with prior 
+approval.") 
+            print("* Students are not allowed to receive guests inside the hostel 
+rooms.") 
+   
+ 
+   
+ 
+            print("* Use of mobile phones may be restricted or time-bound, especially 
+during study hours and after lights-out.") 
+            print("\n8. **Leave & Outings**") 
+            print("-----------------------") 
+            print("* Leave from the hostel must be requested in writing and approved 
+by the warden and school authorities.") 
+            print("* Overnight leave is allowed only with parental permission and 
+approval.") 
+            print("* Unauthorized absence from the hostel will result in strict 
+disciplinary action.") 
+            print("\n9. **Use of Property**") 
+            print("----------------------") 
+            print("* Any damage must be reported and may be charged to the 
+responsible student.") 
+            print("* Do not shift or exchange furniture without permission.") 
+        elif ins == "2": 
+            print("Please read the all the instructions careful before deciding the option 
+for Hostel") 
+            print("\nFee Structure for Hostel (only from Grade - 9)") 
+            print("______________________________________") 
+            print("\nTerm 1 Fee\t\t: ₹20,000 ") 
+            print("\nTerm 2 Fee\t\t: ₹5,000  ") 
+            print("\nFood Fee\t\t\t: ₹8,000") 
+            print("\nTotal \t\t\t: ₹33,000") 
+        else: 
+   
+ 
+   
+ 
+            print("Invalid choice") 
+             
+def login(): 
+    username = input("\nEnter username: ") 
+    password = input("\nEnter password: ") 
+ 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+    cursor.execute("SELECT Role FROM users WHERE Username=%s AND 
+Password=%s", (username, password)) 
+    rec = cursor.fetchone() 
+    mycon.close() 
+ 
+    if not rec: 
+        print("❌ Invalid login.") 
+        return None 
+    return rec[0] 
+ 
+def add_user(): 
+    username = input("\nNew username: ") 
+    password = input("\nPassword: ") 
+    role = input("\nRole (admin/student): ").strip().lower() 
+   
+ 
+   
+ 
+    if role not in ("admin", "student"): 
+        print("❌ Role must be 'admin' or 'student'.") 
+        return 
+ 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+    try: 
+        cursor.execute("INSERT INTO users (Username, Password, Role) VALUES 
+(%s,%s,%s)", (username, password, role)) 
+        mycon.commit() 
+        print("✅ User added.") 
+    except sqltor.Error as err: 
+        print("❌ Error:", err) 
+    mycon.close() 
+ 
+def reset_password(): 
+    username = input("\nUsername to reset: ") 
+    new_pass = input("\nNew password: ") 
+ 
+    mycon = sqltor.connect(host='localhost', user='root', passwd='root', 
+database='school') 
+    cursor = mycon.cursor() 
+   
+ 
+   
+ 
+    cursor.execute("UPDATE users SET Password=%s WHERE Username=%s", 
+(new_pass, username)) 
+    mycon.commit() 
+    if cursor.rowcount > 0: 
+        print("\n✅ Password updated.") 
+    else: 
+        print("\n⚠️ Username not found.") 
+    mycon.close() 
+ 
+import os 
+ 
+def admin_panel(): 
+    while True: 
+        
+print("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~") 
+        print("                                                                        🏫 ADMIN 
+DASHBOARD 🏫                                                                     ") 
+        
+print("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~") 
+        print("+------+-----------------------------+") 
+        print("| No.    |                 Choices                    |") 
+        print("+------+-----------------------------+") 
+        print("|  1)     |     Add student") 
+   
+ 
+   
+ 
+        print("+------+-----------------------------+") 
+        print("|  2)     |     Add Staff ") 
+        print("+------+-----------------------------+") 
+        print("|  3)     |     View All Staff  ") 
+        print("+------+-----------------------------+") 
+        print("|  4)     |     View All Students") 
+        print("+------+-----------------------------+") 
+        print("|  5)     |     Search Student ") 
+        print("+------+-----------------------------+") 
+        print("|  6)     |     Search Staff ") 
+        print("+------+-----------------------------+") 
+        print("|  7)     |     Update Student") 
+        print("+------+-----------------------------+") 
+        print("|  8)     |     Update Staff  ") 
+        print("+------+-----------------------------+") 
+        print("|  9)     |     Delete Student") 
+        print("+------+-----------------------------+") 
+        print("| 10)    |     Delete Staff ") 
+        print("+------+-----------------------------+") 
+        print("| 11)    |     View All Attendance ") 
+        print("+------+-----------------------------+") 
+        print("| 12)    |     Add User ") 
+        print("+------+-----------------------------+") 
+   
+ 
+   
+ 
+        print("| 13)    |     Reset Password") 
+        print("+------+-----------------------------+") 
+        print("| 14)    |     Logout  ") 
+        print("+------+-----------------------------+") 
+                         
+        choice = input("\nEnter choice: ").strip() 
+        if choice == "1" : 
+            add_student() 
+        elif choice == "2" : 
+            add_staff() 
+        elif choice == "3" : 
+            view_all_staff() 
+        elif choice == "4": 
+            view_all_students() 
+        elif choice == "5" : 
+            search_student() 
+        elif choice == "6" : 
+            search_staff() 
+        elif choice == "7" : 
+            update_student() 
+        elif choice == "8" : 
+            update_staff() 
+        elif choice == "9" : 
+   
+ 
+   
+ 
+            delete_student() 
+        elif choice == "10": 
+            delete_staff() 
+        elif choice == "11": 
+            view_all_attendance() 
+        elif choice == "12": 
+            add_user() 
+        elif choice == "13": 
+            reset_password() 
+        elif choice == "14": 
+            print("\n You are successfully logout!") 
+            break 
+        else: print("\n⚠️ Invalid choice.") 
+ 
+def uni(): 
+    grade = input("\nEnter grade : ") 
+    if grade ==  "LKG": 
+        print("\t\t\t        UNIFORM SCHEDULE FOR KINDERGARDEN ") 
+        print("\t\t\t       _____________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+   
+ 
+   
+ 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Wednesday : \t\tSports Uniform") 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday : \t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+        print("\n\t\t\t Friday : \t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+ 
+    elif grade ==  "UKG": 
+        print("\t\t\t        UNIFORM SCHEDULE FOR KINDERGARDEN ") 
+        print("\t\t\t       _____________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Wednesday : \t\tSports Uniform") 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday : \t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+        print("\n\t\t\t Friday : \t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+ 
+   
+ 
+   
+ 
+    elif grade ==  "1": 
+        print("\t\t\t        UNIFORM SCHEDULE FOR GRADE - 1 ") 
+        print("\t\t\t       ________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Wednesday : \t\tSports Uniform") 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday : \t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+        print("\n\t\t\t Friday : \t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+ 
+    elif grade ==  "2": 
+        print("\t\t\t        UNIFORM SCHEDULE FOR GRADE - 2 ") 
+        print("\t\t\t       ________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+        print("\t\t\t _________") 
+   
+ 
+   
+ 
+        print("\n\t\t\t Wednesday : \t\tSports Uniform") 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday : \t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+        print("\n\t\t\t Friday : \t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+ 
+    elif grade ==  "3": 
+        print("\t\t\t        UNIFORM SCHEDULE FOR GRADE - 3 ") 
+        print("\t\t\t       ________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Wednesday : \t\tSports Uniform") 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday : \t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+        print("\n\t\t\t Friday : \t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+ 
+    elif grade ==  "4": 
+   
+ 
+   
+ 
+        print("\t\t\t        UNIFORM SCHEDULE FOR GRADE - 4 ") 
+        print("\t\t\t       ________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Wednesday : \t\tSports Uniform") 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday : \t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+        print("\n\t\t\t Friday : \t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+ 
+    elif grade ==  "5": 
+        print("\t\t\t        UNIFORM SCHEDULE FOR GRADE - 5 ") 
+        print("\t\t\t       ________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Wednesday : \t\tSports Uniform") 
+   
+ 
+   
+ 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday : \t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+        print("\n\t\t\t Friday : \t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+ 
+    elif grade ==  "6": 
+        print("\t\t\t        UNIFORM SCHEDULE FOR GRADE - 6 ") 
+        print("\t\t\t       ________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Wednesday : \t\tSports Uniform") 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday : \t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+        print("\n\t\t\t Friday : \t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+        print("\n\t\t\t Saturday : \t\tActivity Uniform") 
+        print("\t\t\t __________") 
+ 
+   
+ 
+   
+ 
+    elif grade ==  "7": 
+        print("\t\t\t        UNIFORM SCHEDULE FOR GRADE - 7 ") 
+        print("\t\t\t       ________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Wednesday : \t\tSports Uniform") 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday : \t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+        print("\n\t\t\t Friday : \t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+        print("\n\t\t\t Saturday : \t\tActivity Uniform") 
+        print("\t\t\t __________") 
+ 
+    elif grade ==  "8": 
+        print("\t\t\t        UNIFORM SCHEDULE FOR GRADE - 8 ") 
+        print("\t\t\t       ________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+   
+ 
+   
+ 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Wednesday : \t\tSports Uniform") 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday : \t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+        print("\n\t\t\t Friday : \t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+        print("\n\t\t\t Saturday : \t\tActivity Uniform") 
+        print("\t\t\t __________") 
+ 
+    elif grade ==  "9": 
+        print("\t\t\t        UNIFORM SCHEDULE FOR GRADE - 9 ") 
+        print("\t\t\t       ________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Wednesday : \t\tSports Uniform") 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday : \t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+   
+ 
+   
+ 
+        print("\n\t\t\t Friday : \t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+        print("\n\t\t\t Saturday : \t\tActivity Uniform") 
+        print("\t\t\t __________") 
+ 
+    elif grade ==  "10": 
+        print("\t\t\t        UNIFORM SCHEDULE FOR GRADE - 10 ") 
+        print("\t\t\t       ________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Wednesday : \t\tSports Uniform") 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday : \t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+        print("\n\t\t\t Friday : \t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+        print("\n\t\t\t Saturday : \t\tActivity Uniform") 
+        print("\t\t\t __________") 
+ 
+    elif grade ==  "11": 
+   
+ 
+   
+ 
+        print("\t\t\t        UNIFORM SCHEDULE FOR GRADE - 11 ") 
+        print("\t\t\t       ________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Wednesday : \t\tSports Uniform") 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday : \t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+        print("\n\t\t\t Friday : \t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+        print("\n\t\t\t Saturday : \t\tActivity Uniform") 
+        print("\t\t\t __________") 
+ 
+    elif grade ==  "12": 
+        print("\t\t\t        UNIFORM SCHEDULE FOR GRADE - 12 ") 
+        print("\t\t\t       ________________________________") 
+        print("\n\t\t\t_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+        print("\n\t\t\t Monday : \t\tActivity Uniform") 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Tuesday : \t\tNavy Blue Uniform" ) 
+   
+ 
+   
+ 
+        print("\t\t\t _________") 
+        print("\n\t\t\t Wednesday :\t\tSports Uniform") 
+        print("\t\t\t ____________") 
+        print("\n\t\t\t Thursday :\t\tActivity Uniform") 
+        print("\t\t\t ___________") 
+        print("\n\t\t\t Friday :\t\t\tNavy Blue Uniform") 
+        print("\t\t\t ________") 
+        print("\n\t\t\t Saturday :\t\tActivity Uniform") 
+        print("\t\t\t __________") 
+         
+def exam(): 
+    print("\n1) Exam Schedule ") 
+    print("\n2) Holidays and Special Events ") 
+    choice = input("\nEnter your choice : ") 
+    if choice == "1": 
+        grade = input("\nEnter your grade : ") 
+        if grade ==  "1": 
+            print("\nEXAM SCHEDULE FOR GRADE 1 ") 
+            print("___________________________") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+            print("\nRevision -1: 15/09/2025 to 19/09/2025 ") 
+            print("\nTerm 1 - : 22/09/2025 to 30/09/2025 ") 
+            print("\nRevision - 2: 12/01/2026 to 16/01/2026") 
+   
+ 
+   
+ 
+            print("\nRevision - 3: 16/02/2026 to 20/02/2026") 
+            print("\nAnnual Exams : 09/03/2026 to 17/03/2026 ") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+             
+        elif grade ==  "2": 
+            print("\nEXAM SCHEDULE FOR GRADE 2 ") 
+            print("___________________________") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+            print("\nRevision -1: 15/09/2025 to 19/09/2025 ") 
+            print("\nTerm 1 - : 22/09/2025 to 30/09/2025 ") 
+            print("\nRevision - 2: 12/01/2026 to 16/01/2026") 
+            print("\nRevision - 3: 16/02/2026 to 20/02/2026") 
+            print("\nAnnual Exams : 09/03/2026 to 17/03/2026 ") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+ 
+        elif grade ==  "3": 
+            print("\nEXAM SCHEDULE FOR GRADE 3 ") 
+            print("___________________________") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+            print("\nRevision -1: 15/09/2025 to 19/09/2025 ") 
+            print("\nTerm 1 - : 22/09/2025 to 30/09/2025 ") 
+            print("\nRevision - 2: 12/01/2026 to 16/01/2026") 
+            print("\nRevision - 3: 16/02/2026 to 20/02/2026") 
+   
+ 
+   
+ 
+            print("\nAnnual Exams : 09/03/2026 to 17/03/2026 ") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+ 
+        elif grade ==  "4": 
+            print("\nEXAM SCHEDULE FOR GRADE 4 ") 
+            print("___________________________") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+            print("\nRevision -1: 15/09/2025 to 19/09/2025 ") 
+            print("\nTerm 1 - : 22/09/2025 to 30/09/2025 ") 
+            print("\nRevision - 2: 12/01/2026 to 16/01/2026") 
+            print("\nRevision - 3: 16/02/2026 to 20/02/2026") 
+            print("\nAnnual Exams : 09/03/2026 to 17/03/2026 ") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+ 
+        elif grade ==  "5": 
+            print("\nEXAM SCHEDULE FOR GRADE 5 ") 
+            print("___________________________") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+            print("\nRevision -1: 15/09/2025 to 19/09/2025 ") 
+            print("\nTerm 1 - : 22/09/2025 to 30/09/2025 ") 
+            print("\nRevision - 2: 12/01/2026 to 16/01/2026") 
+            print("\nRevision - 3: 16/02/2026 to 20/02/2026") 
+            print("\nAnnual Exams : 09/03/2026 to 17/03/2026 ") 
+   
+ 
+   
+ 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+ 
+        elif grade == "6": 
+            print("\nEXAM SCHEDULE FOR GRADE 6 ") 
+            print("__________________________________") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+            print("\nRevision -1: 16/09/2025 to 20/09/2025 ") 
+            print("\nTerm 1 - : 23/09/2025 to 01/10/2025 ") 
+            print("\nRevision - 2: 13/01/2026 to 17/01/2026") 
+            print("\nRevision - 3: 17/02/2026 to 21/02/2026") 
+            print("\nAnnual Exams : 10/03/2026 to 18/03/2026") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+             
+        elif grade == "7": 
+            print("\nEXAM SCHEDULE FOR GRADE 7 ") 
+            print("__________________________________") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+            print("\nRevision -1: 16/09/2025 to 20/09/2025 ") 
+            print("\nTerm 1 - : 23/09/2025 to 01/10/2025 ") 
+            print("\nRevision - 2: 13/01/2026 to 17/01/2026") 
+            print("\nRevision - 3: 17/02/2026 to 21/02/2026") 
+            print("\nAnnual Exams : 10/03/2026 to 18/03/2026") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+   
+ 
+   
+ 
+ 
+        elif grade == "8": 
+            print("\nEXAM SCHEDULE FOR GRADE 8 ") 
+            print("__________________________________") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+            print("\nRevision -1: 16/09/2025 to 20/09/2025 ") 
+            print("\nTerm 1 - : 23/09/2025 to 01/10/2025 ") 
+            print("\nRevision - 2: 13/01/2026 to 17/01/2026") 
+            print("\nRevision - 3: 17/02/2026 to 21/02/2026") 
+            print("\nAnnual Exams : 10/03/2026 to 18/03/2026") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+             
+ 
+        elif grade == "9": 
+            print("EXAM SCHEDULE FOR GRADE - 9 ") 
+            print("_____________________________________") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+            print("\nRevision -1: 16/09/2025 to 20/09/2025 ") 
+            print("\nTerm 1 - : 23/09/2025 to 01/10/2025 ") 
+            print("\nRevision - 2: 13/01/2026 to 17/01/2026") 
+            print("\nRevision - 3: 17/02/2026 to 21/02/2026") 
+            print("\nAnnual Exams : 10/03/2026 to 18/03/2026") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+   
+ 
+   
+ 
+ 
+        elif grade == "10": 
+            print("\nEXAM SCHEDULE FOR GRADE - 10 ") 
+            print("_____________________________________") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+            print("\nRT 1: \t1/09/2025 to 6/09/2025") 
+            print("\nRT 2: \t8/09/2025 to 12/09/2025") 
+            print("\nTERM 1 ASSESSMENT SCHEDULE") 
+            print("_____________________________") 
+            print("\nSeptember: 22/09/2025 to 26/09/2025") 
+            print("\nBOARD EXAM SCHEDULE ") 
+            print(" __________________________") 
+            print("\nMicro 1\t:\t6/10/2025 to 10/10/2025") 
+            print("\nMicro 2\t:\t13/10/2025 to 17/10/2025") 
+            print("\nMicro 3\t:\t20/10/2025  to 24/10/2025") 
+            print("\nMicro 4\t:\t27/10/2025 to 31/10/2025") 
+            print("________________________________________________") 
+            print("\nMacro 1\t:\t3/11/2025 to 7/11/2025") 
+            print("\nMacro 2\t:\t10/11/2025 to 14/11/2025") 
+            print("________________________________________________") 
+            print("\nMock  1\t:\t17/11/2025 to 21/11/2025") 
+            print("\nMock  2\t:\t24/11/2025 to 28/11/2025") 
+            print("________________________________________________") 
+   
+ 
+   
+ 
+            print("\nPreparatory 1\t:\t1/12/2025 to 5/12/2025") 
+            print("\nPreparatory 2\t:\t8/12/2025 to 12/12/2025") 
+            print("________________________________________________") 
+            print("\nPreparatory 3\t:\t15/12/2025 to  19/12/2025") 
+            print("\nPRE-BOARD\t:               5/01/2026 to 23/01/2026") 
+            print("________________________________________________") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+         
+        elif grade == "11": 
+            print("\nEXAM SCHEDULE FOR GRADE - 11 ") 
+            print("_____________________________________") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+            print("\nRevision -1\t:\t16/09/2025 to 20/09/2025 ") 
+            print("\nTerm 1  \t\t:\t23/09/2025 to 01/10/2025 ") 
+            print("\nRevision -2\t:\t13/01/2026 to 17/01/2026") 
+            print("\nRevision -3\t:\t17/02/2026 to 21/02/2026") 
+            print("\nPractical Exams\t:\t02/03/2026 to 6/03/2026") 
+            print("\nAnnual Exams\t:\t10/03/2026 to 18/03/2026") 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+ 
+        elif grade == "12": 
+            print("\nEXAM SCHEDULE FOR GRADE - 12 ") 
+            print("______________________________") 
+   
+ 
+   
+ 
+            print("\nRT 1: \t01/09/2025 to 6/09/2025") 
+            print("\nRT 2: \t08/09/2025 to 12/09/2025") 
+            print("\nTERM 1 ASSESSMENT SCHEDULE") 
+            print("_____________________________") 
+            print("\nSeptember: 22/09/2025 to 26/09/2025") 
+            print("\nBOARD EXAM SCHEDULE ") 
+            print(" ________________________") 
+            print("\nMicro 1\t\t:\t06/10/2025 to 10/10/2025") 
+            print("\nMicro 2\t\t:\t13/10/2025 to 17/10/2025") 
+            print("\nMicro 3\t\t:\t20/10/2025  to 24/10/2025") 
+            print("\nMicro 4\t\t:\t27/10/2025 to 31/10/2025") 
+            print("________________________________________________") 
+            print("\nMacro 1\t\t:\t03/11/2025 to 7/11/2025") 
+            print("\nMacro 2\t\t:\t10/11/2025 to 14/11/2025") 
+            print("\nMock   \t\t:\t17/11/2025 to 21/11/2025") 
+            print("________________________________________________") 
+            print("\nModel Practical 1\t:\t24/11/2025 to 28/11/2025") 
+            print("\nModel Practical 2\t:\t01/12/2025 to 5/12/2025") 
+            print("________________________________________________") 
+            print("\nPreparatory 1\t:\t8/12/2025 to 12/12/2025") 
+            print("\nPreparatory 2\t:\t15/12/2025 to  19/12/2025") 
+            print("________________________________________________") 
+            print("\nPRE-BOARD\t:\t5/01/2026 to 23/01/2026") 
+   
+ 
+   
+ 
+            print("\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ") 
+ 
+    elif choice == "2": 
+        print("\n1) Special Events") 
+        print("\n2) Holidays ") 
+        ch = input("\nEnter your choice : ") 
+        if ch == "1": 
+            print("\nSPECIAL EVENTS") 
+            print("_______________") 
+            print("Annual Day\t: 11-07-2025 ") 
+            print("Independance Day\t: 15-08-2025") 
+            print("Diwali Celebration\t: 18-10-2025 ") 
+            print("Chirstmas Day\t: 22-12-2025 ") 
+            print("Sports Day\t: 24-01-2026") 
+            print("Pongal Celebration\t: 12-01-2026") 
+                   
+        elif ch == "2": 
+            print("\nHOLIDAYS (2025-2026)") 
+            print("| NO |\tDAY\t|\tDATE\t  |\tHOLIDAY\t\t|") 
+            
+print("_____________________________________________________________
+") 
+            print("|       |                     |                                |                                            |") 
+   
+ 
+   
+ 
+            print("\n   1        Thursday\t         10-04-2025\t             Mahveer Jayanthi") 
+            print("|       |                     |                                |                                            |") 
+            print("\n   2        Monday\t         14-04-2025\t             Tamil New Year") 
+            print("|       |                     |                                |                                            |") 
+            print("\n   3        Friday\t         18-04-2025\t             Good Friday") 
+            print("|       |                     |                                |                                            |") 
+            print("\n   4        Thursday\t         01-05-2025\t             May day") 
+            print("|       |                     |                                |                                            |") 
+            print("\n   5        Saturday\t         07-06-2025\t             Bakrid") 
+            print("|       |                     |                                |                                            |") 
+            print("\n   6        Sunday\t         06-07-2025\t             Muharram") 
+            print("|       |                     |                                |                                            |") 
+            print("\n   7        Friday\t         15-08-2025\t             Independance") 
+            print("|       |                     |                                |                                            |") 
+            print("\n   8        Saturday\t         16-08-2025\t             Krishna Jayanthi") 
+            print("|       |                     |                                |                                            |") 
+            print("\n   9        Wednesday\t         27-08-2025\t             Vinayakar 
+Chathurthi") 
+            print("|       |                     |                                |                                            |") 
+            print("\n 10        Friday\t         05-09-2025\t             Milad - un - Nabi") 
+            print("|       |                     |                                |                                            |") 
+            print("\n 11        Wednesday\t         01-10-2025\t             Ayutha Pooja") 
+            print("|       |                     |                                |                                            |") 
+   
+ 
+   
+ 
+            print("\n 12        Thursday\t         02-10-2025\t             Vijaya Dasami") 
+            print("|       |                     |                                |                                            |") 
+            print("\n 13        Thursday\t         02-10-2025\t             Gandhi Jayanthi") 
+            print("|       |                     |                                |                                            |") 
+            print("\n 14        Monday\t         20-10-2025\t             Deepavali") 
+            print("|       |                     |                                |                                            |") 
+            print("\n 15        Thursday\t         25-12-2025\t             Chiristmas") 
+            print("|       |                     |                                |                                            |") 
+            print("\n 16        Thursday\t         01-01-2026\t             New Year") 
+            print("|       |                     |                                |                                            |") 
+            print("\n 17        Wednesday\t         14-01-2026\t             Pongal") 
+            print("|       |                     |                                |                                            |") 
+            print("\n 18        Thursday\t         15-01-2026\t             Thiruvalluvar day") 
+            print("|       |                     |                                |                                            |") 
+            print("\n 19        Friday\t         16-01-2026\t             Uzhavar Thirunaal") 
+            print("|       |                     |                                |                                            |") 
+            print("\n 20        Monday\t         26-01-2026\t             Republic Day") 
+            print("|       |                     |                                |                                            |") 
+             
+def student_panel(): 
+     
+    while True: 
+   
+ 
+   
+ 
+        
+print('''\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~ 
+                                                                        🏫 Student Dashboard 🏫 
+                                                                        _____________________ 
+                                                                           
+                                                                    1) Mark Attendance (Entry/Exit) 🏫 
+                                                                     
+                                                                    2) View My Biodata 🏫 
+ 
+                                                                    3) View My Attendance Report 🏫 
+                                                                     
+                                                                    4) Fees Structure 🏫 
+ 
+                                                                    5) Uniform Schedule 
+ 
+                                                                    6) Exam Schedule and Holidays 
+                                                                     
+                                                                    7) Logout 🏫 
+                                                                     
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~                                                                  
+        ''') 
+        choice = input("Enter choice: ").strip() 
+   
+ 
+   
+ 
+        if choice == "1": mark_attendance() 
+        elif choice == "2":  
+            search_student() 
+        elif choice == "3":  
+            view_attendance_report() 
+        elif choice == "4": 
+            fees() 
+        elif choice == "5": 
+            uni() 
+        elif choice == "6": 
+            exam() 
+        elif choice == "7": 
+            break 
+        else: 
+            print("⚠️ Invalid choice.") 
+ 
+def rules(): 
+    
+print("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~") 
+    print("🏫 Instructions 🏫") 
+    
+print("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~") 
+   
+ 
+   
+ 
+    print("01)  🏫 Bring your school bag, books, and supplies every day.") 
+    print("02) ⏰ Be on time for class.") 
+    print("03) 🏫  Wear the proper school uniform.") 
+    print("04) 🏫  Come in Proper Hairstyle") 
+    print("05) 🏫  Listen to your teachers carefully.") 
+    print("06) ✏️ Take note") 
+    print("07) 🏫Ask Questions polietly, if you don't understand.") 
+    print("08) 🏫 Respect your classmates and teachers.") 
+    print("09) 🏫 No running or shouting in the corridors.") 
+    print("10) 🏫 Keep the classroom and campus clean.") 
+    print("11)  🏫Leave only after the final bell.") 
+    print("12) ✏️ Finish assignments and submit on time.") 
+    print("13) 🏫 Raise your hand before speaking in class.") 
+    print("14) 🏫 No bullying, fighting, or using bad language.") 
+    print("15) 🏫🏫 No phones or gadgets allowed in class ") 
+    print("16) 🏫 Keep the classroom, playground, and campus clean.") 
+    print("17) 🏫 Take care of school property and plants.") 
+    print("18) 🏫🏫🏫 Maintain discipline in hallways and assembly.") 
+    print("19) 🏫 Wash hands, stay hygienic, and be healthy.") 
+    print("20)🏫 Be prepared for tests, projects, and activities.") 
+ 
+def main_menu(): 
+   
+ 
+   
+ 
+    setup()   
+    while True: 
+        
+print("""\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~ 
+                                                                                   EDUSYNC 
+                                                                          _ _ _ _ _ _ _ _ _ _ _ _  
+                                                                                            
+                                                                                1)  Login  🏫 
+ 
+                                                                                2) School Rules 🏫 
+                                                                                            
+                                                                                3) Exit  🏫 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~       
+                                                            
+        """) 
+        choice = input("Enter choice: ").strip() 
+        if choice == "1": 
+            role = login() 
+            if role == "admin": 
+                admin_panel() 
+            elif role == "student": 
+                student_panel() 
+   
+ 
+   
+ 
+        elif choice == "2": 
+            rules() 
+        elif choice == "3": 
+            break 
+        else: 
+            print("⚠️ Invalid choice.") 
+ 
+if __name__ == "__main__": 
+    main_menu()   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
